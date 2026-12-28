@@ -1,0 +1,34 @@
+# Reference open-weight model configurations for ContextParity experiments.
+# Note: Only locally accessible or Hugging Face Hub open-weight tokenizers
+# are supported. Some repositories (e.g., Gemma, Llama) require HF authentication
+# and license acceptance before downloading.
+# ContextParity makes no claims about proprietary/closed model tokenizers.
+
+models:
+  qwen25_05b_instruct:
+    hf_id: "Qwen/Qwen2.5-0.5B-Instruct"
+    family: "qwen"
+    notes: "Apache-2.0, small multilingual instruction-tuned model suitable for CPU/MPS/GPU."
+    use_chat_template: true
+    add_generation_prompt: true
+
+  qwen25_15b_instruct:
+    hf_id: "Qwen/Qwen2.5-1.5B-Instruct"
+    family: "qwen"
+    notes: "Apache-2.0, stronger Indic comprehension than 0.5B while remaining lightweight."
+    use_chat_template: true
+    add_generation_prompt: true
+
+  gemma2_2b_it:
+    hf_id: "google/gemma-2-2b-it"
+    family: "gemma"
+    notes: "Requires HF token and Gemma license acceptance. Large ~256k multilingual vocabulary."
+    use_chat_template: true
+    add_generation_prompt: true
+
+  llama32_1b_instruct:
+    hf_id: "meta-llama/Llama-3.2-1B-Instruct"
+    family: "llama"
+    notes: "Requires HF token and Llama license acceptance. ~128k vocabulary."
+    use_chat_template: true
+    add_generation_prompt: true

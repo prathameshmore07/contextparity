@@ -1,0 +1,28 @@
+{
+  "source_dataset": "facebook/belebele",
+  "source_configs": {
+    "en": "eng_Latn",
+    "hi": "hin_Deva",
+    "mr": "mar_Deva"
+  },
+  "source_license": "cc-by-sa-4.0",
+  "source_dataset_hash": null,
+  "common_verified_items_available": 900,
+  "unique_passage_links_available": 488,
+  "n_examples": 60,
+  "num_passages_per_example": 5,
+  "unique_document_ids_in_sample": 60,
+  "position_distribution": {
+    "early": 20,
+    "middle": 20,
+    "late": 20
+  },
+  "seed": 42,
+  "output_path": "data/benchmarks/belebele_multidoc_en_hi_mr.jsonl",
+  "dataset_sha256": "b26d177d1432f3862756b2cac11c8cad1a70c3975754f67af6428f35cb4ac2d6",
+  "limitations": [
+    "Distractor stacking across independent FLORES-200 passages tests context retention under truncation rather than naturally cohesive long documents.",
+    "Short instruction wrappers (3 sentences total) were authored by ContextParity and not professionally back-translated.",
+    "Structural section alignment does not guarantee perfect semantic equivalence."
+  ]
+}

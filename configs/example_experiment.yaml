@@ -1,0 +1,30 @@
+# Example reproducible experiment configuration for ContextParity.
+# Run with:
+#   contextparity evaluate --config configs/example_experiment.yaml
+
+seed: 42
+dataset_path: "data/examples/aligned_en_hi_mr.jsonl"
+languages:
+  - "en"
+  - "hi"
+  - "mr"
+
+# Tokenizer backend:
+# - "utf8_bytes" requires zero downloads (deterministic byte-level baseline)
+# - "hf:<repo_id>" loads a Hugging Face tokenizer (requires .[hf] extra)
+tokenizer: "utf8_bytes"
+use_chat_template: true
+add_generation_prompt: true
+
+# Context budget in EXACT full-formatted tokens (or bytes for utf8_bytes).
+# Note: Byte counts for Devanagari are ~3x ASCII bytes per character, which
+# mirrors real subword tokenizer disparities on Indic scripts.
+budgets:
+  - 900
+  - 1200
+  - 1600
+  - 2200
+
+truncation_strategy: "right"
+matching_strategy: "shared_prefix"
+output_dir: "results/example_run"

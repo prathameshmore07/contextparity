@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use ContextParity in your research, please cite it using this metadata."
+title: "ContextParity: Controlled Information-Exposure Evaluation for Multilingual LLMs"
+type: software
+version: 0.2.0
+date-released: 2026-12-28
+license: MIT
+authors:
+  - name: "ContextParity Contributors"
+keywords:
+  - llm-evaluation
+  - multilingual
+  - tokenization
+  - truncation
+  - context-budget
+  - indic-nlp
+references:
+  - type: article
+    title: "Language Model Tokenizers Introduce Unfairness Between Languages"
+    authors:
+      - family-names: Petrov
+        given-names: Aleksandar
+      - family-names: La Malfa
+        given-names: Emanuele
+      - family-names: Torr
+        given-names: Philip H. S.
+      - family-names: Bibi
+        given-names: Adel
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2305.15425"
+  - type: conference-paper
+    title: "Multilingual Needle in a Haystack: Investigating Long-Context Behavior of Multilingual Large Language Models"
+    authors:
+      - family-names: Hengle
+        given-names: Amey
+      - family-names: Bajpai
+        given-names: Prasoon
+      - family-names: Dan
+        given-names: Soham
+      - family-names: Chakraborty
+        given-names: Tanmoy
+    year: 2025
+    collection-title: "Proceedings of NAACL 2025 (Volume 1: Long Papers)"
+    identifiers:
+      - type: other
+        value: "2025.naacl-long.267"
+  - type: article
+    title: "Belebele: a Parallel Reading Comprehension Dataset in 122 Language Variants"
+    authors:
+      - family-names: Bandarkar
+        given-names: Lucas
+    year: 2023
+    notes: "Dataset source (facebook/belebele, CC-BY-SA-4.0)."

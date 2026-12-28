@@ -1,0 +1,4267 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "runs": [
+    {
+      "budget": 589,
+      "path": "results/real_qwen25_05b/llm_eval_budget_589.json",
+      "statistics": {
+        "all_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "full_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 2477.633333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 2557.366666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9533333333333334,
+                  "lower": 0.92,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9827178788781636,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 561.5666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 13,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.15333333333333335,
+                  "lower": 0.12000000000000004,
+                  "upper": 0.18000000000000005,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.24251142042402438,
+                "mean_evidence_retention": 0.26666666666666666,
+                "empty_context_count": 0,
+                "mean_tokens": 589.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.14000000000000004,
+                  "lower": 0.10666666666666669,
+                  "upper": 0.17333333333333337,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.23470654810828012,
+                "mean_evidence_retention": 0.26666666666666666,
+                "empty_context_count": 0,
+                "mean_tokens": 589.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8800000000000002,
+                  "lower": 0.8333333333333335,
+                  "upper": 0.9266666666666666,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8800000000000001,
+                "mean_evidence_retention": 0.8666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 526.1666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.05333333333333333,
+                  "lower": 0.02666666666666667,
+                  "upper": 0.08666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.05333333333333333,
+                "mean_evidence_retention": 0.1,
+                "empty_context_count": 22,
+                "mean_tokens": 344.56666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04666666666666666,
+                  "lower": 0.020000000000000004,
+                  "upper": 0.08000000000000002,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04666666666666666,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 23,
+                "mean_tokens": 329.6333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.11792388144489496,
+                  "upper": 0.40928326158122164,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.09933786495801977,
+                  "upper": 0.4228365229782195,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04,
+                  "lower": 0.013333333333333334,
+                  "upper": 0.07333333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 24,
+                "mean_tokens": 96.03333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04,
+                  "lower": 0.013333333333333334,
+                  "upper": 0.07333333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 24,
+                "mean_tokens": 321.3333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04,
+                  "lower": 0.013333333333333334,
+                  "upper": 0.07333333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 24,
+                "mean_tokens": 323.06666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "full_context": {
+              "en-hi": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.03333333333333333,
+                "upper": 0.5,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.1,
+                "lower": -0.1,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.2,
+                "lower": 0.06666666666666667,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.2,
+                "lower": 0.06666666666666667,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.16666666666666666,
+                "lower": -0.03333333333333333,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.0,
+                "lower": -0.23333333333333334,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.03333333333333333,
+                "lower": -0.06666666666666667,
+                "upper": 0.13333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": -0.13333333333333333,
+                "lower": -0.3333333333333333,
+                "upper": 0.06666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.2,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.16666666666666666,
+                "lower": 0.0,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.16666666666666666,
+                "p_value": 0.12488751124887511,
+                "adjusted_p_value": 0.37466253374662534,
+                "effect_size": 0.16666666666666666,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.2,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.3333333333333333,
+                "lower": 0.13333333333333333,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.3333333333333333,
+                "p_value": 0.014898510148985102,
+                "adjusted_p_value": 0.05959404059594041,
+                "effect_size": 0.3333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.16666666666666666,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.388961103889611,
+                "adjusted_p_value": 0.777922207779222,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.0,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.388961103889611,
+                "adjusted_p_value": 0.777922207779222,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 4.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.03333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=5, n01=4)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.03125,
+              "adjusted_p_value": 0.15625,
+              "effect_size": 0.2,
+              "notes": "Exact binomial test on discordant pairs (n10=6, n01=0)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.0009765625,
+              "adjusted_p_value": 0.005859375,
+              "effect_size": 0.36666666666666664,
+              "notes": "Exact binomial test on discordant pairs (n10=11, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 4.0,
+              "p_value": 0.3876953125,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.13333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=4, n01=8)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "matched_feasible_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "full_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 2477.633333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 2557.366666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9533333333333334,
+                  "lower": 0.92,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9827178788781636,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 561.5666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 13,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.15333333333333335,
+                  "lower": 0.12000000000000004,
+                  "upper": 0.18000000000000005,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.24251142042402438,
+                "mean_evidence_retention": 0.26666666666666666,
+                "empty_context_count": 0,
+                "mean_tokens": 589.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.14000000000000004,
+                  "lower": 0.10666666666666669,
+                  "upper": 0.17333333333333337,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.23470654810828012,
+                "mean_evidence_retention": 0.26666666666666666,
+                "empty_context_count": 0,
+                "mean_tokens": 589.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8800000000000002,
+                  "lower": 0.8333333333333335,
+                  "upper": 0.9266666666666666,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8800000000000001,
+                "mean_evidence_retention": 0.8666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 526.1666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.05333333333333333,
+                  "lower": 0.02666666666666667,
+                  "upper": 0.08666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.05333333333333333,
+                "mean_evidence_retention": 0.1,
+                "empty_context_count": 22,
+                "mean_tokens": 344.56666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04666666666666666,
+                  "lower": 0.020000000000000004,
+                  "upper": 0.08000000000000002,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04666666666666666,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 23,
+                "mean_tokens": 329.6333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.11792388144489496,
+                  "upper": 0.40928326158122164,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.09933786495801977,
+                  "upper": 0.4228365229782195,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04,
+                  "lower": 0.013333333333333334,
+                  "upper": 0.07333333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 24,
+                "mean_tokens": 96.03333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04,
+                  "lower": 0.013333333333333334,
+                  "upper": 0.07333333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 24,
+                "mean_tokens": 321.3333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.04,
+                  "lower": 0.013333333333333334,
+                  "upper": 0.07333333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.04,
+                "mean_evidence_retention": 0.06666666666666667,
+                "empty_context_count": 24,
+                "mean_tokens": 323.06666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "full_context": {
+              "en-hi": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.03333333333333333,
+                "upper": 0.5,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.1,
+                "lower": -0.1,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.2,
+                "lower": 0.06666666666666667,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.2,
+                "lower": 0.06666666666666667,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.16666666666666666,
+                "lower": -0.03333333333333333,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.0,
+                "lower": -0.23333333333333334,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.03333333333333333,
+                "lower": -0.06666666666666667,
+                "upper": 0.13333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": -0.13333333333333333,
+                "lower": -0.3333333333333333,
+                "upper": 0.06666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.2,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.16666666666666666,
+                "lower": 0.0,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.16666666666666666,
+                "p_value": 0.12488751124887511,
+                "adjusted_p_value": 0.37466253374662534,
+                "effect_size": 0.16666666666666666,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.2,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.3333333333333333,
+                "lower": 0.13333333333333333,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.3333333333333333,
+                "p_value": 0.014898510148985102,
+                "adjusted_p_value": 0.05959404059594041,
+                "effect_size": 0.3333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.16666666666666666,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.388961103889611,
+                "adjusted_p_value": 0.777922207779222,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.0,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.3333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.388961103889611,
+                "adjusted_p_value": 0.777922207779222,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 4.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.03333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=5, n01=4)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.03125,
+              "adjusted_p_value": 0.15625,
+              "effect_size": 0.2,
+              "notes": "Exact binomial test on discordant pairs (n10=6, n01=0)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.0009765625,
+              "adjusted_p_value": 0.005859375,
+              "effect_size": 0.36666666666666664,
+              "notes": "Exact binomial test on discordant pairs (n10=11, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 4.0,
+              "p_value": 0.3876953125,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.13333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=4, n01=8)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "infeasible_excluded_count": 0
+      }
+    },
+    {
+      "budget": 1495,
+      "path": "results/real_qwen25_05b/llm_eval_budget_1495.json",
+      "statistics": {
+        "all_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.56,
+                  "lower": 0.52,
+                  "upper": 0.6,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.6410213655842633,
+                "mean_evidence_retention": 0.6,
+                "empty_context_count": 0,
+                "mean_tokens": 1495.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.5333333333333333,
+                  "lower": 0.49333333333333335,
+                  "upper": 0.58,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.623069573837597,
+                "mean_evidence_retention": 0.5666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 1495.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.018477023791270378,
+                  "upper": 0.2132345836261692,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.00817813446065631,
+                  "upper": 0.22073540152296187,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.48000000000000004,
+                  "lower": 0.44000000000000006,
+                  "upper": 0.5199999999999999,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.48000000000000004,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1261.8333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1229.3666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0733654237184855,
+                  "upper": 0.3356435050641603,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0564216964680715,
+                  "upper": 0.34721169883414377,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 296.9,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.018477023791270378,
+                  "upper": 0.2132345836261692,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.00817813446065631,
+                  "upper": 0.22073540152296187,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1195.8666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1229.3666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.4666666666666667,
+                "lower": 0.3,
+                "upper": 0.6333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.4666666666666667,
+                "lower": 0.3,
+                "upper": 0.6333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.4,
+                "lower": 0.23333333333333334,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.16666666666666666,
+                "lower": -0.03333333333333333,
+                "upper": 0.4,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.1,
+                "lower": -0.03333333333333333,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": -0.13333333333333333,
+                "lower": -0.3,
+                "upper": 0.03333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.4666666666666667,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.36666666666666664,
+                "lower": 0.16666666666666666,
+                "upper": 0.6,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.36666666666666664,
+                "p_value": 0.0059994000599940004,
+                "adjusted_p_value": 0.017998200179982,
+                "effect_size": 0.36666666666666664,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.4666666666666667,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.6,
+                "lower": 0.36666666666666664,
+                "upper": 0.8333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.6,
+                "p_value": 9.999000099990002e-05,
+                "adjusted_p_value": 0.00039996000399960006,
+                "effect_size": 0.6,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.4,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.3,
+                "lower": 0.13333333333333333,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.3,
+                "p_value": 0.010998900109989001,
+                "adjusted_p_value": 0.021997800219978002,
+                "effect_size": 0.3,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.16666666666666666,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.3,
+                "lower": 0.13333333333333333,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.3,
+                "p_value": 0.010998900109989001,
+                "adjusted_p_value": 0.021997800219978002,
+                "effect_size": 0.3,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 1.0,
+              "p_value": 0.01171875,
+              "adjusted_p_value": 0.05859375,
+              "effect_size": -0.3,
+              "notes": "Exact binomial test on discordant pairs (n10=1, n01=10)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.5,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=2, n01=0)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.00390625,
+              "adjusted_p_value": 0.0234375,
+              "effect_size": 0.3,
+              "notes": "Exact binomial test on discordant pairs (n10=9, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 1.0,
+              "p_value": 0.01171875,
+              "adjusted_p_value": 0.05859375,
+              "effect_size": -0.3,
+              "notes": "Exact binomial test on discordant pairs (n10=1, n01=10)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "matched_feasible_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.56,
+                  "lower": 0.52,
+                  "upper": 0.6,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.6410213655842633,
+                "mean_evidence_retention": 0.6,
+                "empty_context_count": 0,
+                "mean_tokens": 1495.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11351339317396876,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.11570330822202778,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.5333333333333333,
+                  "lower": 0.49333333333333335,
+                  "upper": 0.58,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.623069573837597,
+                "mean_evidence_retention": 0.5666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 1495.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 30,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.018477023791270378,
+                  "upper": 0.2132345836261692,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.00817813446065631,
+                  "upper": 0.22073540152296187,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.48000000000000004,
+                  "lower": 0.44000000000000006,
+                  "upper": 0.5199999999999999,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.48000000000000004,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1261.8333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1229.3666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0733654237184855,
+                  "upper": 0.3356435050641603,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0564216964680715,
+                  "upper": 0.34721169883414377,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 296.9,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.018477023791270378,
+                  "upper": 0.2132345836261692,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.06666666666666667,
+                  "lower": 0.00817813446065631,
+                  "upper": 0.22073540152296187,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1195.8666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.45333333333333325,
+                  "lower": 0.4066666666666667,
+                  "upper": 0.5,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.4533333333333333,
+                "mean_evidence_retention": 0.5,
+                "empty_context_count": 0,
+                "mean_tokens": 1229.3666666666666,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.4666666666666667,
+                "lower": 0.3,
+                "upper": 0.6333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.4666666666666667,
+                "lower": 0.3,
+                "upper": 0.6333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.4,
+                "lower": 0.23333333333333334,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.16666666666666666,
+                "lower": -0.03333333333333333,
+                "upper": 0.4,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.1,
+                "lower": -0.03333333333333333,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": -0.13333333333333333,
+                "lower": -0.3,
+                "upper": 0.03333333333333333,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.4666666666666667,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.36666666666666664,
+                "lower": 0.16666666666666666,
+                "upper": 0.6,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.36666666666666664,
+                "p_value": 0.0059994000599940004,
+                "adjusted_p_value": 0.017998200179982,
+                "effect_size": 0.36666666666666664,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.4666666666666667,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.6,
+                "lower": 0.36666666666666664,
+                "upper": 0.8333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.6,
+                "p_value": 9.999000099990002e-05,
+                "adjusted_p_value": 0.00039996000399960006,
+                "effect_size": 0.6,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.4,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.3,
+                "lower": 0.13333333333333333,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.3,
+                "p_value": 0.010998900109989001,
+                "adjusted_p_value": 0.021997800219978002,
+                "effect_size": 0.3,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.16666666666666666,
+              "mean_gap_condition_b": -0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.3,
+                "lower": 0.13333333333333333,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.3,
+                "p_value": 0.010998900109989001,
+                "adjusted_p_value": 0.021997800219978002,
+                "effect_size": 0.3,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 1.0,
+              "p_value": 0.01171875,
+              "adjusted_p_value": 0.05859375,
+              "effect_size": -0.3,
+              "notes": "Exact binomial test on discordant pairs (n10=1, n01=10)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.5,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=2, n01=0)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.00390625,
+              "adjusted_p_value": 0.0234375,
+              "effect_size": 0.3,
+              "notes": "Exact binomial test on discordant pairs (n10=9, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 1.0,
+              "p_value": 0.01171875,
+              "adjusted_p_value": 0.05859375,
+              "effect_size": -0.3,
+              "notes": "Exact binomial test on discordant pairs (n10=1, n01=10)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "infeasible_excluded_count": 0
+      }
+    },
+    {
+      "budget": 2401,
+      "path": "results/real_qwen25_05b/llm_eval_budget_2401.json",
+      "statistics": {
+        "all_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.03459988874733419,
+                  "upper": 0.25621082579184085,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.021117137029722576,
+                  "upper": 0.2652884504742081,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9333333333333333,
+                  "lower": 0.8866666666666668,
+                  "upper": 0.9733333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9647596846741742,
+                "mean_evidence_retention": 0.8666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2318.1,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 13,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.03459988874733419,
+                  "upper": 0.25621082579184085,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.021117137029722576,
+                  "upper": 0.2652884504742081,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9133333333333336,
+                  "lower": 0.8733333333333334,
+                  "upper": 0.9533333333333334,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9571254229219144,
+                "mean_evidence_retention": 0.8666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2338.0333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 23,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9000000000000001,
+                  "lower": 0.8533333333333335,
+                  "upper": 0.9400000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9000000000000001,
+                "mean_evidence_retention": 0.8333333333333334,
+                "empty_context_count": 0,
+                "mean_tokens": 2214.733333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2126.4333333333334,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4,
+                  "lower": 0.24590628116801852,
+                  "upper": 0.5767963974667752,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4,
+                  "lower": 0.22655764882859367,
+                  "upper": 0.5939650699481813,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 493.76666666666665,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0733654237184855,
+                  "upper": 0.3356435050641603,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0564216964680715,
+                  "upper": 0.34721169883414377,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2064.733333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2126.4333333333334,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.36666666666666664,
+                "lower": 0.16666666666666666,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.36666666666666664,
+                "lower": 0.16666666666666666,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.03333333333333333,
+                "upper": 0.5,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.16666666666666666,
+                "lower": -0.06666666666666667,
+                "upper": 0.4,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.23333333333333334,
+                "lower": 0.0,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.1,
+                "lower": -0.1,
+                "upper": 0.3,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.36666666666666664,
+              "mean_gap_condition_b": 0.23333333333333334,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.06666666666666667,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.3982601739826017,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.36666666666666664,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.06666666666666667,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.26666666666666666,
+                "p_value": 0.023697630236976304,
+                "adjusted_p_value": 0.09479052094790522,
+                "effect_size": 0.26666666666666666,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.26666666666666666,
+              "mean_gap_condition_b": 0.23333333333333334,
+              "gap_reduction_ci": {
+                "estimate": 0.03333333333333333,
+                "lower": -0.13333333333333333,
+                "upper": 0.2,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.03333333333333333,
+                "p_value": 1.0,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.03333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.16666666666666666,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.06666666666666667,
+                "lower": -0.1,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.06666666666666667,
+                "p_value": 0.6808319168083191,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.06666666666666667,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 2.0,
+              "p_value": 0.6875,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=2, n01=4)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 1.0,
+              "p_value": 0.625,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=3, n01=1)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.03125,
+              "adjusted_p_value": 0.1875,
+              "effect_size": 0.2,
+              "notes": "Exact binomial test on discordant pairs (n10=6, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 2.0,
+              "p_value": 0.6875,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=2, n01=4)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.03333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=0, n01=1)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "matched_feasible_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.03459988874733419,
+                  "upper": 0.25621082579184085,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.021117137029722576,
+                  "upper": 0.2652884504742081,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9333333333333333,
+                  "lower": 0.8866666666666668,
+                  "upper": 0.9733333333333333,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9647596846741742,
+                "mean_evidence_retention": 0.8666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2318.1,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 13,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.03459988874733419,
+                  "upper": 0.25621082579184085,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.1,
+                  "lower": 0.021117137029722576,
+                  "upper": 0.2652884504742081,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9133333333333336,
+                  "lower": 0.8733333333333334,
+                  "upper": 0.9533333333333334,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9571254229219144,
+                "mean_evidence_retention": 0.8666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2338.0333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 23,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9000000000000001,
+                  "lower": 0.8533333333333335,
+                  "upper": 0.9400000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9000000000000001,
+                "mean_evidence_retention": 0.8333333333333334,
+                "empty_context_count": 0,
+                "mean_tokens": 2214.733333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2126.4333333333334,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4,
+                  "lower": 0.24590628116801852,
+                  "upper": 0.5767963974667752,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4,
+                  "lower": 0.22655764882859367,
+                  "upper": 0.5939650699481813,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 493.76666666666665,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0733654237184855,
+                  "upper": 0.3356435050641603,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.16666666666666666,
+                  "lower": 0.0564216964680715,
+                  "upper": 0.34721169883414377,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2064.733333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1666474826824379,
+                  "upper": 0.47875787458714947,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3,
+                  "lower": 0.1473451847547011,
+                  "upper": 0.4939590414625536,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.8200000000000002,
+                  "lower": 0.7733333333333334,
+                  "upper": 0.8666666666666668,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.8200000000000002,
+                "mean_evidence_retention": 0.7666666666666667,
+                "empty_context_count": 0,
+                "mean_tokens": 2126.4333333333334,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.36666666666666664,
+                "lower": 0.16666666666666666,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.36666666666666664,
+                "lower": 0.16666666666666666,
+                "upper": 0.5666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.03333333333333333,
+                "upper": 0.5,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.16666666666666666,
+                "lower": -0.06666666666666667,
+                "upper": 0.4,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.23333333333333334,
+                "lower": 0.0,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.1,
+                "lower": -0.1,
+                "upper": 0.3,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.36666666666666664,
+              "mean_gap_condition_b": 0.23333333333333334,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.06666666666666667,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.3982601739826017,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.36666666666666664,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.06666666666666667,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.26666666666666666,
+                "p_value": 0.023697630236976304,
+                "adjusted_p_value": 0.09479052094790522,
+                "effect_size": 0.26666666666666666,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.26666666666666666,
+              "mean_gap_condition_b": 0.23333333333333334,
+              "gap_reduction_ci": {
+                "estimate": 0.03333333333333333,
+                "lower": -0.13333333333333333,
+                "upper": 0.2,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.03333333333333333,
+                "p_value": 1.0,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.03333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.16666666666666666,
+              "mean_gap_condition_b": 0.1,
+              "gap_reduction_ci": {
+                "estimate": 0.06666666666666667,
+                "lower": -0.1,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.06666666666666667,
+                "p_value": 0.6808319168083191,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.06666666666666667,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 2.0,
+              "p_value": 0.6875,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=2, n01=4)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 1.0,
+              "p_value": 0.625,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=3, n01=1)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.03125,
+              "adjusted_p_value": 0.1875,
+              "effect_size": 0.2,
+              "notes": "Exact binomial test on discordant pairs (n10=6, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 2.0,
+              "p_value": 0.6875,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.06666666666666667,
+              "notes": "Exact binomial test on discordant pairs (n10=2, n01=4)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.03333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=0, n01=1)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "infeasible_excluded_count": 0
+      }
+    },
+    {
+      "budget": 2742,
+      "path": "results/real_qwen25_05b/llm_eval_budget_2742.json",
+      "statistics": {
+        "all_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9733333333333334,
+                  "lower": 0.9466666666666668,
+                  "upper": 0.9933333333333334,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9917993908852079,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2425.1666666666665,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 6,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.19230498083676134,
+                  "upper": 0.5121994835545616,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.1728742215260392,
+                  "upper": 0.5281200447898806,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9733333333333334,
+                  "lower": 0.9466666666666668,
+                  "upper": 0.9933333333333334,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.988983898276008,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2483.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 6,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.11792388144489496,
+                  "upper": 0.40928326158122164,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.09933786495801977,
+                  "upper": 0.4228365229782195,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2323.266666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.19230498083676134,
+                  "upper": 0.5121994835545616,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.1728742215260392,
+                  "upper": 0.5281200447898806,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9533333333333335,
+                  "lower": 0.9133333333333334,
+                  "upper": 0.9866666666666667,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9533333333333334,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2420.5333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 556.3333333333334,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.11792388144489496,
+                  "upper": 0.40928326158122164,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.09933786495801977,
+                  "upper": 0.4228365229782195,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2323.266666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.19230498083676134,
+                  "upper": 0.5121994835545616,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.1728742215260392,
+                  "upper": 0.5281200447898806,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2400.233333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.03333333333333333,
+                "upper": 0.5,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.23333333333333334,
+                "lower": 0.0,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.03333333333333333,
+                "lower": -0.16666666666666666,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.26666666666666666,
+              "mean_gap_condition_b": 0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": 0.0,
+                "upper": 0.3,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.13333333333333333,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.1,
+                "lower": 0.0,
+                "upper": 0.20083333333332878,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.1,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.1,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.23333333333333334,
+              "mean_gap_condition_b": 0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.1,
+                "lower": 0.0,
+                "upper": 0.20083333333332878,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.1,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.1,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.13333333333333333,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.1,
+                "lower": 0.0,
+                "upper": 0.20083333333332878,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.1,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.1,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.25,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.1,
+              "notes": "Exact binomial test on discordant pairs (n10=0, n01=3)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.03333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=1, n01=0)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.25,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.1,
+              "notes": "Exact binomial test on discordant pairs (n10=0, n01=3)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "matched_feasible_samples": {
+          "num_examples": 30,
+          "by_condition": {
+            "conventional_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.0950510717728987,
+                  "upper": 0.3730569641314825,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.2,
+                  "lower": 0.07713551200106562,
+                  "upper": 0.3856665109966071,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9733333333333334,
+                  "lower": 0.9466666666666668,
+                  "upper": 0.9933333333333334,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9917993908852079,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2425.1666666666665,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 6,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.19230498083676134,
+                  "upper": 0.5121994835545616,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.1728742215260392,
+                  "upper": 0.5281200447898806,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9733333333333334,
+                  "lower": 0.9466666666666668,
+                  "upper": 0.9933333333333334,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.988983898276008,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2483.0,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 6,
+                "infeasible_count": 0
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.3023238890769976,
+                  "upper": 0.638577003801267,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.4666666666666667,
+                  "lower": 0.2834180791835371,
+                  "upper": 0.6567447618392659,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 1.0,
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 1.0,
+                "mean_evidence_retention": 1.0,
+                "empty_context_count": 0,
+                "mean_tokens": 590.9666666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.11792388144489496,
+                  "upper": 0.40928326158122164,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.09933786495801977,
+                  "upper": 0.4228365229782195,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2323.266666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.19230498083676134,
+                  "upper": 0.5121994835545616,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.1728742215260392,
+                  "upper": 0.5281200447898806,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9533333333333335,
+                  "lower": 0.9133333333333334,
+                  "upper": 0.9866666666666667,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9533333333333334,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2420.5333333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            },
+            "matched_context": {
+              "en": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.21873920806100708,
+                  "upper": 0.5448643634520511,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.36666666666666664,
+                  "lower": 0.1992986250120345,
+                  "upper": 0.5614401509880425,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 556.3333333333334,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "hi": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.11792388144489496,
+                  "upper": 0.40928326158122164,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.23333333333333334,
+                  "lower": 0.09933786495801977,
+                  "upper": 0.4228365229782195,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2323.266666666667,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              },
+              "mr": {
+                "n": 30,
+                "n_scored": 30,
+                "accuracy_wilson_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.19230498083676134,
+                  "upper": 0.5121994835545616,
+                  "confidence_level": 0.95,
+                  "method": "wilson_score"
+                },
+                "accuracy_exact_binomial_ci": {
+                  "estimate": 0.3333333333333333,
+                  "lower": 0.1728742215260392,
+                  "upper": 0.5281200447898806,
+                  "confidence_level": 0.95,
+                  "method": "clopper_pearson_exact"
+                },
+                "retention_clustered_ci": {
+                  "estimate": 0.9466666666666669,
+                  "lower": 0.9000000000000002,
+                  "upper": 0.9800000000000001,
+                  "confidence_level": 0.95,
+                  "method": "clustered_bootstrap(clusters=30,n=2000)"
+                },
+                "mean_partial_retention": 0.9466666666666667,
+                "mean_evidence_retention": 0.9333333333333333,
+                "empty_context_count": 0,
+                "mean_tokens": 2400.233333333333,
+                "budget_violations": 0,
+                "context_limit_exceeded": 0,
+                "mandatory_violations": 0,
+                "infeasible_count": 0
+              }
+            }
+          },
+          "language_gaps": {
+            "conventional_truncation": {
+              "en-hi": {
+                "estimate": 0.26666666666666666,
+                "lower": 0.03333333333333333,
+                "upper": 0.5,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "mandatory_preserving_truncation": {
+              "en-hi": {
+                "estimate": 0.23333333333333334,
+                "lower": 0.0,
+                "upper": 0.4666666666666667,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            },
+            "matched_context": {
+              "en-hi": {
+                "estimate": 0.13333333333333333,
+                "lower": -0.1,
+                "upper": 0.36666666666666664,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "en-mr": {
+                "estimate": 0.03333333333333333,
+                "lower": -0.16666666666666666,
+                "upper": 0.23333333333333334,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              }
+            }
+          },
+          "gap_change_tests": {
+            "en-hi:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.26666666666666666,
+              "mean_gap_condition_b": 0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.13333333333333333,
+                "lower": 0.0,
+                "upper": 0.3,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.13333333333333333,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.13333333333333333,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:conventional_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.13333333333333333,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.1,
+                "lower": 0.0,
+                "upper": 0.20083333333332878,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.1,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.1,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-hi:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.23333333333333334,
+              "mean_gap_condition_b": 0.13333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.1,
+                "lower": 0.0,
+                "upper": 0.20083333333332878,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.1,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.1,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            },
+            "en-mr:mandatory_preserving_truncation_to_matched": {
+              "n_pairs": 30,
+              "mean_gap_condition_a": 0.13333333333333333,
+              "mean_gap_condition_b": 0.03333333333333333,
+              "gap_reduction_ci": {
+                "estimate": 0.1,
+                "lower": 0.0,
+                "upper": 0.20083333333332878,
+                "confidence_level": 0.95,
+                "method": "clustered_bootstrap(clusters=30,n=2000)"
+              },
+              "permutation_test": {
+                "test_name": "paired_permutation",
+                "n_pairs": 30,
+                "statistic": 0.1,
+                "p_value": 0.25747425257474255,
+                "adjusted_p_value": 1.0,
+                "effect_size": 0.1,
+                "notes": "Two-sided sign-flip test with n_permutations=10000."
+              }
+            }
+          },
+          "paired_accuracy_tests": {
+            "en:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.25,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.1,
+              "notes": "Exact binomial test on discordant pairs (n10=0, n01=3)."
+            },
+            "hi:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.03333333333333333,
+              "notes": "Exact binomial test on discordant pairs (n10=1, n01=0)."
+            },
+            "mr:matched_vs_conventional_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "en:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 0.25,
+              "adjusted_p_value": 1.0,
+              "effect_size": -0.1,
+              "notes": "Exact binomial test on discordant pairs (n10=0, n01=3)."
+            },
+            "hi:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            },
+            "mr:matched_vs_mandatory_preserving_truncation": {
+              "test_name": "mcnemar_exact",
+              "n_pairs": 30,
+              "statistic": 0.0,
+              "p_value": 1.0,
+              "adjusted_p_value": 1.0,
+              "effect_size": 0.0,
+              "notes": "No discordant pairs (n10=0, n01=0)."
+            }
+          }
+        },
+        "infeasible_excluded_count": 0
+      }
+    }
+  ]
+}

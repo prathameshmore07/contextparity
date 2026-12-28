@@ -1,0 +1,26 @@
+# Versioned reproducible experiment config using facebook/belebele (CC-BY-SA-4.0)
+# and Qwen/Qwen2.5-0.5B-Instruct / Qwen2.5-1.5B-Instruct tokenizers.
+
+seed: 42
+dataset_path: "data/benchmarks/belebele_multidoc_en_hi_mr.jsonl"
+languages:
+  - "en"
+  - "hi"
+  - "mr"
+
+tokenizer: "hf:Qwen/Qwen2.5-1.5B-Instruct"
+tokenizer_revision: null
+use_chat_template: true
+add_generation_prompt: true
+
+# Budgets derived from Qwen2.5 token-length distribution (EN median, midpoint, HI median, MR p75).
+budgets:
+  - 589
+  - 1495
+  - 2401
+  - 2742
+
+truncation_strategy: "right"
+matching_strategy: "shared_prefix"
+weight_policy: "error"
+output_dir: "results/belebele_qwen25_15b_cli"

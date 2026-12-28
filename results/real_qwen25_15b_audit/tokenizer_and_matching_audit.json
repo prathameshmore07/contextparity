@@ -1,0 +1,424 @@
+{
+  "tokenizer_stats": {
+    "tokenizer_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "tokenizer_revision": null,
+    "is_fast": true,
+    "has_chat_template": true,
+    "bos_token": null,
+    "eos_token": "<|im_end|>",
+    "pad_token": "<|endoftext|>",
+    "n_examples": 60,
+    "canonical_template_id_prompts": 180,
+    "system_role_folded_prompts": 0,
+    "ambiguous_span_prompts": 0,
+    "non_additive_prompts": 180,
+    "total_prompts": 180,
+    "additivity_delta_range": [
+      13,
+      17
+    ],
+    "mean_additivity_delta": 13.6,
+    "token_stats_by_language": {
+      "en": {
+        "mean": 594.3333333333334,
+        "median": 589.0,
+        "p25": 553.75,
+        "p75": 639.75,
+        "min": 422,
+        "max": 804
+      },
+      "hi": {
+        "mean": 2499.2166666666667,
+        "median": 2401.0,
+        "p25": 2319.0,
+        "p75": 2674.75,
+        "min": 1808,
+        "max": 3311
+      },
+      "mr": {
+        "mean": 2586.266666666667,
+        "median": 2547.5,
+        "p25": 2398.25,
+        "p75": 2741.5,
+        "min": 1912,
+        "max": 3516
+      }
+    },
+    "expansion_ratio_vs_en": {
+      "hi": {
+        "mean": 4.210260307990949,
+        "median": 4.167742366242322,
+        "min": 3.653250773993808,
+        "max": 4.680960548885078
+      },
+      "mr": {
+        "mean": 4.352436384609416,
+        "median": 4.339027672897821,
+        "min": 3.7291021671826625,
+        "max": 4.817619783616692
+      }
+    }
+  },
+  "budgets": [
+    589,
+    1495,
+    2401,
+    2742
+  ],
+  "budget_audits": [
+    {
+      "budget": 589,
+      "config_sha256": "bcef69f7204d1619c5eaf3dc5900b34b7415787cac7e0dce14929ce7f7c4dbcd",
+      "dataset_sha256": "b26d177d1432f3862756b2cac11c8cad1a70c3975754f67af6428f35cb4ac2d6",
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 180,
+        "non_additive_prompts": 180,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.6,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.8066666666666668,
+        "max_retention_gap": 1.0,
+        "mean_exposure_parity_ratio": 0.15083333333333335,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 60,
+        "examples_with_mandatory_violations": 60,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.9499999999999997,
+          "hi": 0.15,
+          "mr": 0.14333333333333337
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.85,
+        "max_retention_gap": 1.0,
+        "mean_exposure_parity_ratio": 0.03805555555555555,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 60,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.8833333333333331,
+          "hi": 0.043333333333333335,
+          "mr": 0.03666666666666666
+        }
+      },
+      "matched_context": {
+        "num_examples": 60,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 10,
+        "both_empty_count": 50,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.03333333333333333,
+          "hi": 0.03333333333333333,
+          "mr": 0.03333333333333333
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 50,
+        "optimality_status_counts": {
+          "exact_proven": 60
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 1058.8506669992057,
+        "peak_memory_bytes": 4335854
+      }
+    },
+    {
+      "budget": 1495,
+      "config_sha256": "43b74b7e439d7299e725c886ac2386bc1a98ccc993b6a347a0b18d8ba46cac1e",
+      "dataset_sha256": "b26d177d1432f3862756b2cac11c8cad1a70c3975754f67af6428f35cb4ac2d6",
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 180,
+        "non_additive_prompts": 180,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.6,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.48000000000000004,
+        "max_retention_gap": 0.8,
+        "mean_exposure_parity_ratio": 0.52,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 60,
+        "examples_with_mandatory_violations": 60,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.5433333333333334,
+          "mr": 0.52
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.5533333333333333,
+        "max_retention_gap": 0.8,
+        "mean_exposure_parity_ratio": 0.44666666666666666,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 60,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.4733333333333333,
+          "mr": 0.4466666666666665
+        }
+      },
+      "matched_context": {
+        "num_examples": 60,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.4466666666666665,
+          "hi": 0.4466666666666665,
+          "mr": 0.4466666666666665
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 0,
+        "optimality_status_counts": {
+          "exact_proven": 60
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 931.0715829997207,
+        "peak_memory_bytes": 9949122
+      }
+    },
+    {
+      "budget": 2401,
+      "config_sha256": "2231c75e8c4b5cb2293da17badae511b12356aa05e7a1f31c1836fe52fc56296",
+      "dataset_sha256": "b26d177d1432f3862756b2cac11c8cad1a70c3975754f67af6428f35cb4ac2d6",
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 180,
+        "non_additive_prompts": 180,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.6,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.25,
+        "mean_retention_gap": 0.10333333333333332,
+        "max_retention_gap": 0.4,
+        "mean_exposure_parity_ratio": 0.8966666666666667,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 27,
+        "examples_with_mandatory_violations": 45,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.9266666666666663,
+          "mr": 0.8999999999999996
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.25,
+        "mean_retention_gap": 0.17666666666666664,
+        "max_retention_gap": 0.6,
+        "mean_exposure_parity_ratio": 0.8233333333333334,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 45,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.883333333333333,
+          "mr": 0.823333333333333
+        }
+      },
+      "matched_context": {
+        "num_examples": 60,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.823333333333333,
+          "hi": 0.823333333333333,
+          "mr": 0.823333333333333
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 0,
+        "optimality_status_counts": {
+          "exact_proven": 60
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 573.7766670008568,
+        "peak_memory_bytes": 15382076
+      }
+    },
+    {
+      "budget": 2742,
+      "config_sha256": "0b4420a88963e7eeaf67390c4ef332b310e60f557ec09780c8b8071030a34d08",
+      "dataset_sha256": "b26d177d1432f3862756b2cac11c8cad1a70c3975754f67af6428f35cb4ac2d6",
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 180,
+        "non_additive_prompts": 180,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.6,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.75,
+        "mean_retention_gap": 0.039999999999999994,
+        "max_retention_gap": 0.19999999999999996,
+        "mean_exposure_parity_ratio": 0.9600000000000001,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 12,
+        "examples_with_mandatory_violations": 15,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.9766666666666666,
+          "mr": 0.963333333333333
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 60,
+        "consistent_rate": 0.75,
+        "mean_retention_gap": 0.05999999999999999,
+        "max_retention_gap": 0.4,
+        "mean_exposure_parity_ratio": 0.94,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 15,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.9499999999999997,
+          "mr": 0.9433333333333331
+        }
+      },
+      "matched_context": {
+        "num_examples": 60,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 60,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.9399999999999997,
+          "hi": 0.9399999999999997,
+          "mr": 0.9399999999999997
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 0,
+        "optimality_status_counts": {
+          "exact_proven": 60
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 434.6235829998477,
+        "peak_memory_bytes": 16770250
+      }
+    }
+  ],
+  "algorithm_scaling": [
+    {
+      "strategy": "shared_prefix",
+      "budget": 2401,
+      "n_examples": 10,
+      "feasible_count": 10,
+      "infeasible_count": 0,
+      "mean_retention_feasible": 0.8,
+      "mean_runtime_ms": 6.199712400120916,
+      "total_verification_calls": 90,
+      "total_nodes_visited": 20,
+      "feasible_budget_violations": 0,
+      "optimality_status_counts": {
+        "exact_proven": 10
+      }
+    },
+    {
+      "strategy": "exact_subset",
+      "budget": 2401,
+      "n_examples": 10,
+      "feasible_count": 10,
+      "infeasible_count": 0,
+      "mean_retention_feasible": 0.8,
+      "mean_runtime_ms": 7.3901665999073884,
+      "total_verification_calls": 102,
+      "total_nodes_visited": 289,
+      "feasible_budget_violations": 0,
+      "optimality_status_counts": {
+        "exact_proven": 10
+      }
+    },
+    {
+      "strategy": "exhaustive",
+      "budget": 2401,
+      "n_examples": 10,
+      "feasible_count": 10,
+      "infeasible_count": 0,
+      "mean_retention_feasible": 0.8,
+      "mean_runtime_ms": 7.415633300297486,
+      "total_verification_calls": 102,
+      "total_nodes_visited": 320,
+      "feasible_budget_violations": 0,
+      "optimality_status_counts": {
+        "exact_proven": 10
+      }
+    },
+    {
+      "strategy": "greedy_weighted",
+      "budget": 2401,
+      "n_examples": 10,
+      "feasible_count": 10,
+      "infeasible_count": 0,
+      "mean_retention_feasible": 0.8,
+      "mean_runtime_ms": 13.733708399740863,
+      "total_verification_calls": 300,
+      "total_nodes_visited": 100,
+      "feasible_budget_violations": 0,
+      "optimality_status_counts": {
+        "heuristic": 10
+      }
+    }
+  ]
+}
