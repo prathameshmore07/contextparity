@@ -1,4 +1,4 @@
-# Fully pinned reproducible experiment configuration (ContextParity v0.2.0 final validation).
+# Pinned reproducible experiment configuration (ContextParity v0.1.0).
 # Model & tokenizer revision: Qwen/Qwen2.5-1.5B-Instruct @ 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
 # Dataset revision: facebook/belebele @ c8e56b6fb6e58e7000e648ffb8828375ac7c059b (CC-BY-SA-4.0)
 # Dataset SHA-256: bba176910cd7f8ee98d01958bbc190074710ecb1858a01313158a6b76335f682

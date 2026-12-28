@@ -2,18 +2,20 @@ cff-version: 1.2.0
 message: "If you use ContextParity in your research, please cite it using this metadata."
 title: "ContextParity: Controlled Information-Exposure Evaluation for Multilingual LLMs"
 type: software
-version: 0.2.0
+version: 0.1.0
 date-released: 2026-12-28
 license: MIT
+repository-code: "https://github.com/prathameshmore07/contextparity"
 authors:
-  - name: "ContextParity Contributors"
+  - name: "Prathamesh More"
+    alias: "prathameshmore07"
 keywords:
+  - ai-safety
   - llm-evaluation
-  - multilingual
+  - multilingual-nlp
   - tokenization
   - truncation
-  - context-budget
-  - indic-nlp
+  - reproducibility
 references:
   - type: article
     title: "Language Model Tokenizers Introduce Unfairness Between Languages"
@@ -47,9 +49,12 @@ references:
       - type: other
         value: "2025.naacl-long.267"
   - type: article
-    title: "Belebele: a Parallel Reading Comprehension Dataset in 122 Language Variants"
+    title: "The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants"
     authors:
       - family-names: Bandarkar
         given-names: Lucas
     year: 2023
-    notes: "Dataset source (facebook/belebele, CC-BY-SA-4.0)."
+    identifiers:
+      - type: other
+        value: "arXiv:2308.16884"
+    notes: "Dataset source (facebook/belebele, CC BY-SA 4.0)."

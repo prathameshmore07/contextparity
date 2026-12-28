@@ -1,4 +1,4 @@
-# ContextParity Final Validation & Research Report (v0.2.0)
+# ContextParity Final Validation & Research Report (v0.1.0)
 
 > **Evidence classification:**
 > - **Actual empirical results:** Pinned `Qwen/Qwen2.5-1.5B-Instruct` (`989aa7980e4cf806f80c7fef2b1adb7bc71aa306`) `n=200` tokenizer audit; pinned `Qwen/Qwen2.5-0.5B-Instruct` (`7ae557604adf67be50417f59c2c2f167def9a775`) `n=30` (4 budgets) and `n=60` controlled MPS evaluations (including `no_context` and `gold_passage` controls); `k=2..10` `_ExactVerifier` before/after memory & runtime benchmarks.
@@ -10,7 +10,7 @@
 
 | Asset | Identifier / Revision | License |
 | --- | --- | --- |
-| Software library | ContextParity `v0.2.0` (`requirements-research.lock`, 67 packages) | MIT ([LICENSE](../LICENSE)) |
+| Software library | ContextParity `v0.1.0` (`requirements-research.lock`, 67 packages) | MIT ([LICENSE](../LICENSE)) |
 | Public dataset | `facebook/belebele` @ `c8e56b6fb6e58e7000e648ffb8828375ac7c059b` | **CC BY-SA 4.0** ([DATA_LICENSE.md](../DATA_LICENSE.md)) |
 | 60-example benchmark | `data/benchmarks/belebele_multidoc_en_hi_mr.jsonl` (`sha256: b26d177d...ac2d6`) | CC BY-SA 4.0 derivative |
 | 200-example benchmark | `data/benchmarks/belebele_multidoc_200_en_hi_mr.jsonl` (`sha256: bba17691...f682`) | CC BY-SA 4.0 derivative |
@@ -88,7 +88,7 @@ Artifacts: `results/algorithm_scaling_qwen25.json` (before) vs `results/algorith
 - **`ruff check src tests scripts`**: `All checks passed!`
 - **`mypy src/contextparity` (strict)**: `Success: no issues found in 12 source files`
 - **`pytest -v`**: **`47 passed in 2.43s`** (includes new `test_final_regressions.py` with 60-example arbitrary non-monotonic 16-subset table property test verifying `exhaustive`, `exact_subset`, and `shared_prefix`, count-vs-build parity on real Qwen2.5 tokenizer, Devanagari conjunct repeated-span ambiguity, and MCQ parser edge cases).
-- **Clean-venv wheel install:** Built `dist/contextparity-0.2.0-py3-none-any.whl`, installed into fresh `/tmp/cp_clean_venv`, ran `contextparity validate data/benchmarks/belebele_multidoc_200_en_hi_mr.jsonl --languages en,hi,mr --strict-provenance --strict-weights` → `valid: true`, removed temp venv.
+- **Clean-venv wheel install:** Built `dist/contextparity-0.1.0-py3-none-any.whl`, installed into a fresh temporary virtualenv, and ran `contextparity validate data/benchmarks/belebele_multidoc_200_en_hi_mr.jsonl --languages en,hi,mr --strict-provenance --strict-weights` → `valid: true`.
 
 ---
 
