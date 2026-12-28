@@ -1,0 +1,41 @@
+{
+  "source_dataset": "facebook/belebele",
+  "source_configs": {
+    "en": "eng_Latn",
+    "hi": "hin_Deva",
+    "mr": "mar_Deva"
+  },
+  "source_license": "cc-by-sa-4.0",
+  "source_revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+  "common_verified_items_available": 900,
+  "unique_passage_links_available": 488,
+  "n_examples": 200,
+  "num_passages_per_example": 5,
+  "unique_document_ids_in_sample": 200,
+  "gold_distractor_contamination_count": 0,
+  "answer_distribution": {
+    "A": 53,
+    "B": 53,
+    "C": 50,
+    "D": 44
+  },
+  "distractor_reuse_stats": {
+    "unique_distractor_links_used": 393,
+    "mean_uses_per_distractor": 2.036,
+    "max_uses_of_single_distractor": 7,
+    "links_reused_more_than_once": 250
+  },
+  "position_distribution": {
+    "early": 67,
+    "middle": 67,
+    "late": 66
+  },
+  "seed": 42,
+  "output_path": "data/benchmarks/belebele_multidoc_200_en_hi_mr.jsonl",
+  "dataset_sha256": "bba176910cd7f8ee98d01958bbc190074710ecb1858a01313158a6b76335f682",
+  "limitations": [
+    "Distractor stacking across independent FLORES-200 passages tests context retention under truncation rather than naturally cohesive long documents.",
+    "Short instruction wrappers (3 sentences total) were authored by ContextParity and not professionally back-translated.",
+    "Structural section alignment does not guarantee perfect semantic equivalence."
+  ]
+}

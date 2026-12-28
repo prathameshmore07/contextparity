@@ -16,10 +16,11 @@ ContextParity provides:
 5. **Statistical rigor:** Wilson score CIs (labeled asymptotic, not exact), Clopper-Pearson exact binomial CIs, document-clustered bootstrap CIs, McNemar's test, paired permutation tests, **direct gap-change tests**, and Holm-Bonferroni multiple-comparison adjustment—reporting all-sample and matched-feasible subsets separately.
 6. **Separated metrics:** budget compliance, mandatory retention, full vs. partial context retention, post-hoc answer-evidence retention, empty-context counts (`exposure_parity_ratio=None` when both empty), infeasibility status, optimality status, runtime, and peak memory.
 
-## Verified Pilot Highlight (`facebook/belebele`, `n=30`, Qwen2.5)
+## Verified Pilot Highlight (`facebook/belebele`, Qwen2.5)
 
-- **Real token expansion (`Qwen2.5-1.5B-Instruct`, `n=60`, 180 prompts):** EN median `589`, HI median `2,401` (**4.21×** mean), MR median `2,547.5` (**4.35×** mean); **180/180** prompts non-additive (`+13` to `+17` tokens).
-- **Real MPS inference (`Qwen2.5-0.5B-Instruct`, `budget=1495`):** Protecting mandatory queries (Cond C) left EN with `1.00` evidence vs. `0.50` for HI/MR (`en-hi` gap `0.400`, `en-mr` gap `0.167`). Matching exposure (Cond D) reduced both gaps by **`0.300`** (`p_adj=0.0220`, clustered bootstrap) **by dropping English accuracy from `0.467 → 0.167`**, not by improving HI/MR—and raw output auditing caught `Qwen2.5-0.5B` collapsing to `"D"` on 30/30 HI items. See [docs/research_report.md](docs/research_report.md) for full honest results and failure analysis.
+- **Real token expansion (`Qwen2.5-1.5B-Instruct@989aa7980e`, `n=200`, 600 prompts):** EN median `598`, HI median `2,479.5` (**4.20×** mean), MR median `2,565` (**4.34×** mean); **600/600** prompts non-additive (`+13` to `+17` tokens).
+- **Controlled MPS evaluation (`Qwen2.5-0.5B-Instruct@7ae557604a`, `n=60`):** `no_context` / `gold_passage` / `full_context` controls confirmed HI `"D"` option bias even on gold passages (`gold_passage` HI `0.200`, `D=53/60`). Under `budget=1495`, `C→D` reduced gaps (`en-hi` and `en-mr` by `0.250`, Holm `p_adj=0.0075`) **solely by dropping English from `0.500 → 0.250`** when removing excess evidence—not by improving HI/MR. See [docs/research_report.md](docs/research_report.md).
+- **Memory optimization (`_ExactVerifier` count-only cache):** At `k=10` `exact_subset`, Python `tracemalloc` peak dropped **`80.07 → 0.60 MiB` (134.3×)** and runtime improved **`23.1%`** with identical optima and proofs.
 
 ## Installation
 
@@ -61,7 +62,9 @@ python scripts/run_real_experiment.py \
 - [Research & Empirical Audit Report](docs/research_report.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
 - [Citation Metadata](CITATION.cff)
-- [License (MIT)](LICENSE)
+- [License (MIT — software only)](LICENSE)
+- [Dataset Licensing & Attribution (CC BY-SA 4.0)](DATA_LICENSE.md)
+- [Pinned Research Environment Lock](requirements-research.lock)
 
 ## Honest Caveats
 

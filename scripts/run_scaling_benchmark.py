@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import resource
 from typing import Any
 
 from contextparity.dataset import load_dataset
@@ -134,7 +135,8 @@ def main() -> int:
                 "verification_calls": res.verification_calls,
                 "nodes_visited": res.nodes_visited,
                 "runtime_ms": round(prof.runtime_ms, 2),
-                "peak_memory_bytes": prof.peak_memory_bytes,
+                "tracemalloc_peak_bytes": prof.peak_memory_bytes,
+                "process_max_rss_bytes": int(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss),
                 "feasible_budget_violations": len(res.budget_violations) if res.feasible else 0,
             }
         if ex_opt_obj is not None and ex_opt_obj > 0:

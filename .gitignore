@@ -14,8 +14,11 @@ venv/
 .ruff_cache/
 results/*
 !results/real_qwen25_15b_audit/
+!results/real_qwen25_15b_v2/
 !results/real_qwen25_05b/
+!results/real_qwen25_05b_controls/
 !results/algorithm_scaling_qwen25.json
+!results/algorithm_scaling_qwen25_after.json
 outputs/
 *.log
 .DS_Store

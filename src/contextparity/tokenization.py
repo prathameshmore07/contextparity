@@ -202,6 +202,64 @@ def _locate_section_spans(
     return spans, all_unambiguous
 
 
+def _prepare_messages(
+    variant: LocalizedVariant,
+    selected_section_ids: set[str] | None,
+    cfg: RenderConfig,
+) -> tuple[list[ChatMessage], list[LocalizedSection]]:
+    ordered = variant.ordered_sections()
+    chosen = [
+        sec
+        for sec in ordered
+        if selected_section_ids is None or sec.section_id in selected_section_ids
+    ]
+    sys_parts: list[str] = []
+    user_parts: list[str] = []
+    sys_meta: list[LocalizedSection] = []
+    user_meta: list[LocalizedSection] = []
+    for sec in chosen:
+        if cfg.include_system_instructions and sec.role == "instruction":
+            sys_parts.append(_format_section_text(sec, cfg))
+            sys_meta.append(sec)
+        else:
+            user_parts.append(_format_section_text(sec, cfg))
+            user_meta.append(sec)
+    messages: list[ChatMessage] = []
+    if sys_parts:
+        messages.append(ChatMessage(role="system", content=cfg.section_separator.join(sys_parts)))
+    if user_parts or not messages:
+        messages.append(ChatMessage(role="user", content=cfg.section_separator.join(user_parts)))
+    return messages, sys_meta + user_meta
+
+
+def count_prompt_tokens(
+    variant: LocalizedVariant,
+    tokenizer: TokenizerAdapter,
+    *,
+    selected_section_ids: set[str] | None = None,
+    render_config: RenderConfig | None = None,
+) -> int:
+    """Compute exact full-input token count without retaining prompt text or spans.
+
+    Uses the EXACT same message construction and canonical chat-template
+    tokenization path as :func:`build_prompt`.
+    """
+    cfg = render_config or RenderConfig()
+    messages, _ = _prepare_messages(variant, selected_section_ids, cfg)
+    use_template = cfg.use_chat_template and tokenizer.supports_chat_template
+    if isinstance(tokenizer, HuggingFaceTokenizerAdapter) and use_template:
+        _, token_ids, _ = tokenizer.render_and_tokenize_chat(
+            messages, add_generation_prompt=cfg.add_generation_prompt
+        )
+        return len(token_ids)
+    formatted_text = tokenizer.render_messages(
+        messages,
+        add_generation_prompt=cfg.add_generation_prompt,
+        use_chat_template=use_template,
+    )
+    return len(tokenizer.encode(formatted_text, add_special_tokens=cfg.add_special_tokens))
+
+
 def build_prompt(
     variant: LocalizedVariant,
     tokenizer: TokenizerAdapter,
@@ -215,31 +273,7 @@ def build_prompt(
     to avoid double-BOS bugs and guarantee audited token IDs match model inference IDs.
     """
     cfg = render_config or RenderConfig()
-    ordered = variant.ordered_sections()
-    chosen = [
-        sec
-        for sec in ordered
-        if selected_section_ids is None or sec.section_id in selected_section_ids
-    ]
-
-    sys_parts: list[str] = []
-    user_parts: list[str] = []
-    sys_meta: list[LocalizedSection] = []
-    user_meta: list[LocalizedSection] = []
-
-    for sec in chosen:
-        if cfg.include_system_instructions and sec.role == "instruction":
-            sys_parts.append(_format_section_text(sec, cfg))
-            sys_meta.append(sec)
-        else:
-            user_parts.append(_format_section_text(sec, cfg))
-            user_meta.append(sec)
-
-    messages: list[ChatMessage] = []
-    if sys_parts:
-        messages.append(ChatMessage(role="system", content=cfg.section_separator.join(sys_parts)))
-    if user_parts or not messages:
-        messages.append(ChatMessage(role="user", content=cfg.section_separator.join(user_parts)))
+    messages, ordered_for_spans = _prepare_messages(variant, selected_section_ids, cfg)
 
     use_template = cfg.use_chat_template and tokenizer.supports_chat_template
     system_folded = False
@@ -253,7 +287,6 @@ def build_prompt(
             add_generation_prompt=cfg.add_generation_prompt,
         )
         canonical_ids = True
-        ordered_for_spans = sys_meta + user_meta
     else:
         if isinstance(tokenizer, HuggingFaceTokenizerAdapter):
             revision = tokenizer.revision
@@ -263,7 +296,6 @@ def build_prompt(
             use_chat_template=use_template,
         )
         token_ids = tokenizer.encode(formatted_text, add_special_tokens=cfg.add_special_tokens)
-        ordered_for_spans = sys_meta + user_meta
 
     spans, spans_unambiguous = _locate_section_spans(
         formatted_text=formatted_text,

@@ -67,6 +67,11 @@ def main() -> int:
     parser.add_argument("--num-passages", type=int, default=5)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument(
+        "--revision",
+        default="c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+        help="Pinned Hugging Face dataset revision commit SHA.",
+    )
+    parser.add_argument(
         "--output",
         default="data/benchmarks/belebele_multidoc_en_hi_mr.jsonl",
     )
@@ -87,9 +92,9 @@ def main() -> int:
 
     dataset_revision: str | None = None
     for lang, cfg in LANG_CONFIGS.items():
-        ds = hf_load_dataset("facebook/belebele", cfg, split="test")
+        ds = hf_load_dataset("facebook/belebele", cfg, split="test", revision=args.revision)
         if dataset_revision is None:
-            dataset_revision = getattr(getattr(ds, "info", None), "hash", None)
+            dataset_revision = args.revision
         idx_map: dict[tuple[str, int], dict[str, Any]] = {}
         for row in ds:
             key = (str(row["link"]), int(row["question_number"]))
@@ -223,17 +228,41 @@ def main() -> int:
             }
         )
 
+    # Contamination & distractor-reuse audit.
+    contamination_hits = 0
+    distractor_counts: dict[str, int] = {}
+    answer_counts: dict[str, int] = {lbl: 0 for lbl in LABELS}
+    for e in examples:
+        g = e["metadata"]["gold_link"]
+        ans = e["languages"]["en"]["reference_answer"]
+        answer_counts[ans] = answer_counts.get(ans, 0) + 1
+        d_links = e["metadata"]["distractor_links"]
+        if g in d_links or len(d_links) != len(set(d_links)):
+            contamination_hits += 1
+        for d in d_links:
+            distractor_counts[d] = distractor_counts.get(d, 0) + 1
+    assert contamination_hits == 0, f"Detected {contamination_hits} gold/duplicate contaminations!"
+    reuse_vals = list(distractor_counts.values())
+
     out_path = write_jsonl(args.output, examples)
     manifest = {
         "source_dataset": "facebook/belebele",
         "source_configs": LANG_CONFIGS,
         "source_license": "cc-by-sa-4.0",
-        "source_dataset_hash": dataset_revision,
+        "source_revision": dataset_revision,
         "common_verified_items_available": len(verified_keys),
         "unique_passage_links_available": len(unique_links),
         "n_examples": len(examples),
         "num_passages_per_example": args.num_passages,
         "unique_document_ids_in_sample": len({e["document_id"] for e in examples}),
+        "gold_distractor_contamination_count": contamination_hits,
+        "answer_distribution": answer_counts,
+        "distractor_reuse_stats": {
+            "unique_distractor_links_used": len(distractor_counts),
+            "mean_uses_per_distractor": round(sum(reuse_vals) / len(reuse_vals), 3),
+            "max_uses_of_single_distractor": max(reuse_vals),
+            "links_reused_more_than_once": sum(1 for v in reuse_vals if v > 1),
+        },
         "position_distribution": {
             pos: sum(1 for e in examples if e["metadata"]["gold_position"] == pos)
             for pos in ("early", "middle", "late")

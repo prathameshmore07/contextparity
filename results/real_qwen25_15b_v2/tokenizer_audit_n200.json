@@ -1,0 +1,333 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dataset": "data/benchmarks/belebele_multidoc_200_en_hi_mr.jsonl",
+  "dataset_sha256": "bba176910cd7f8ee98d01958bbc190074710ecb1858a01313158a6b76335f682",
+  "n_examples": 200,
+  "token_stats": {
+    "en": {
+      "mean": 603.005,
+      "median": 598.0,
+      "p25": 554.0,
+      "p75": 650.25,
+      "min": 415,
+      "max": 859
+    },
+    "hi": {
+      "mean": 2529.29,
+      "median": 2479.5,
+      "p25": 2295.75,
+      "p75": 2722.0,
+      "min": 1716,
+      "max": 3507
+    },
+    "mr": {
+      "mean": 2617.45,
+      "median": 2565.0,
+      "p25": 2409.75,
+      "p75": 2829.75,
+      "min": 1737,
+      "max": 3715
+    }
+  },
+  "expansion_ratio_vs_en": {
+    "hi": {
+      "mean": 4.200583251831613,
+      "median": 4.194515063642399,
+      "min": 3.4495289367429343,
+      "max": 4.731884057971015
+    },
+    "mr": {
+      "mean": 4.3444033867092084,
+      "median": 4.360189454691259,
+      "min": 3.625841184387618,
+      "max": 4.862565445026178
+    }
+  },
+  "budget_audits": [
+    {
+      "budget": 589,
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 600,
+        "non_additive_prompts": 600,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.603333333333333,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.812,
+        "max_retention_gap": 1.0,
+        "mean_exposure_parity_ratio": 0.13308333333333333,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 200,
+        "examples_with_mandatory_violations": 200,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.9370000000000008,
+          "hi": 0.13599999999999968,
+          "mr": 0.1269999999999997
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.8440000000000001,
+        "max_retention_gap": 1.0,
+        "mean_exposure_parity_ratio": 0.029916666666666668,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 200,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.8710000000000007,
+          "hi": 0.03600000000000002,
+          "mr": 0.029000000000000012
+        }
+      },
+      "matched_context": {
+        "num_examples": 200,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 27,
+        "both_empty_count": 173,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.02700000000000001,
+          "hi": 0.02700000000000001,
+          "mr": 0.02700000000000001
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 173,
+        "optimality_status_counts": {
+          "exact_proven": 200
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 3595.116083999528,
+        "tracemalloc_peak_bytes": 11236072
+      }
+    },
+    {
+      "budget": 1495,
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 600,
+        "non_additive_prompts": 600,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.603333333333333,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.485,
+        "max_retention_gap": 0.8,
+        "mean_exposure_parity_ratio": 0.515,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 200,
+        "examples_with_mandatory_violations": 200,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.5349999999999997,
+          "mr": 0.5179999999999998
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.0,
+        "mean_retention_gap": 0.5670000000000001,
+        "max_retention_gap": 1.0,
+        "mean_exposure_parity_ratio": 0.43300000000000005,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 200,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.46000000000000013,
+          "mr": 0.4350000000000002
+        }
+      },
+      "matched_context": {
+        "num_examples": 200,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 199,
+        "both_empty_count": 1,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.4330000000000003,
+          "hi": 0.4330000000000003,
+          "mr": 0.4330000000000003
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 1,
+        "optimality_status_counts": {
+          "exact_proven": 200
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 3476.491041999907,
+        "tracemalloc_peak_bytes": 30558180
+      }
+    },
+    {
+      "budget": 2401,
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 600,
+        "non_additive_prompts": 600,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.603333333333333,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.23,
+        "mean_retention_gap": 0.11499999999999998,
+        "max_retention_gap": 0.4,
+        "mean_exposure_parity_ratio": 0.885,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 100,
+        "examples_with_mandatory_violations": 154,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.9110000000000007,
+          "mr": 0.8870000000000006
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.23,
+        "mean_retention_gap": 0.192,
+        "max_retention_gap": 0.6,
+        "mean_exposure_parity_ratio": 0.8079999999999999,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 154,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.8500000000000004,
+          "mr": 0.811
+        }
+      },
+      "matched_context": {
+        "num_examples": 200,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.8079999999999999,
+          "hi": 0.8079999999999999,
+          "mr": 0.8079999999999999
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 0,
+        "optimality_status_counts": {
+          "exact_proven": 200
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 2773.26420800091,
+        "tracemalloc_peak_bytes": 49489290
+      }
+    },
+    {
+      "budget": 2742,
+      "tokenization_diagnostics": {
+        "total_prompts_checked": 600,
+        "non_additive_prompts": 600,
+        "min_additivity_delta": 13,
+        "max_additivity_delta": 17,
+        "mean_additivity_delta": 13.603333333333333,
+        "ambiguous_span_prompts": 0,
+        "system_role_folded_prompts": 0
+      },
+      "conventional_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.69,
+        "mean_retention_gap": 0.039999999999999994,
+        "max_retention_gap": 0.4,
+        "mean_exposure_parity_ratio": 0.96,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 39,
+        "examples_with_mandatory_violations": 62,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.9740000000000003,
+          "mr": 0.9610000000000002
+        }
+      },
+      "mandatory_preserving_truncation": {
+        "num_examples": 200,
+        "consistent_rate": 0.69,
+        "mean_retention_gap": 0.071,
+        "max_retention_gap": 0.4,
+        "mean_exposure_parity_ratio": 0.929,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 62,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 1.0,
+          "hi": 0.9470000000000003,
+          "mr": 0.9300000000000006
+        }
+      },
+      "matched_context": {
+        "num_examples": 200,
+        "consistent_rate": 1.0,
+        "mean_retention_gap": 0.0,
+        "max_retention_gap": 0.0,
+        "mean_exposure_parity_ratio": 1.0,
+        "non_empty_parity_count": 200,
+        "both_empty_count": 0,
+        "examples_with_asymmetry": 0,
+        "examples_with_mandatory_violations": 0,
+        "examples_with_budget_violations": 0,
+        "mean_retention_by_language": {
+          "en": 0.9290000000000005,
+          "hi": 0.9290000000000005,
+          "mr": 0.9290000000000005
+        },
+        "infeasible_count": 0,
+        "empty_context_count": 0,
+        "optimality_status_counts": {
+          "exact_proven": 200
+        },
+        "feasible_budget_violations": 0,
+        "runtime_ms": 2436.9627500000206,
+        "tracemalloc_peak_bytes": 55523572
+      }
+    }
+  ]
+}
