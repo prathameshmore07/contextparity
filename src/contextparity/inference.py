@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Callable, Sequence
-from typing import Any, Protocol, runtime_checkable
+from typing import Any, Protocol, cast, runtime_checkable
 
 
 @runtime_checkable
@@ -136,7 +136,7 @@ class HuggingFaceCausalLMRunner:
             **kwargs,
         )
         self._model.to(self._device)
-        self._model.eval()  # type: ignore[no-untyped-call]
+        cast(Any, self._model).eval()
 
         cfg_max = getattr(self._model.config, "max_position_embeddings", None)
         if effective_context_limit is not None:
