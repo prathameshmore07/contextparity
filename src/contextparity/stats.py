@@ -19,6 +19,7 @@ from collections.abc import Callable, Sequence
 from typing import Any
 
 import numpy as np
+from numpy.typing import NDArray
 from scipy import stats
 
 from contextparity.schemas import ConfidenceInterval, PairedTestResult
@@ -106,7 +107,7 @@ def clopper_pearson_ci(
 def bootstrap_ci(
     values: Sequence[float],
     *,
-    stat_fn: Callable[[np.ndarray], float] | None = None,
+    stat_fn: Callable[[NDArray[np.float64]], float] | None = None,
     n_resamples: int = 2000,
     confidence_level: float = 0.95,
     seed: int = 42,
